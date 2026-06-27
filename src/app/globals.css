@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --surface: #f8f1e7;
+  --background: #fffdf9;
+  --foreground: #2f241d;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-manrope);
+  --font-heading: var(--font-space-grotesk);
+}
+
+body {
+  background:
+    radial-gradient(circle at 0 0, #f7e0bd 0%, rgba(247, 224, 189, 0.25) 30%, transparent 62%),
+    radial-gradient(circle at 100% 100%, #d9e5c5 0%, rgba(217, 229, 197, 0.2) 32%, transparent 68%),
+    linear-gradient(160deg, #fff8f0 0%, #f8f1e7 45%, #efe6d7 100%);
+  color: var(--foreground);
+  font-family: var(--font-manrope), sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-space-grotesk), sans-serif;
+}
